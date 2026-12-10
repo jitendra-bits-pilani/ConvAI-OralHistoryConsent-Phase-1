@@ -1,0 +1,124 @@
+{
+  "generated": "2026-12-05T21:57:38",
+  "environment": {
+    "python": "3.13.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD"
+  },
+  "M1_intent": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "errors": []
+  },
+  "M1b_intent_stress": {
+    "n": 12,
+    "accuracy": 0.25,
+    "macro_f1": 0.095,
+    "errors": [
+      {
+        "text": "I don't want to use anything, just checking what Meera agreed to",
+        "gold": "consent_info",
+        "pred": "check_use"
+      },
+      {
+        "text": "Has Joseph changed his mind about the website?",
+        "gold": "consent_info",
+        "pred": "unknown"
+      },
+      {
+        "text": "she said she doesn't want the radio people to have it anymore",
+        "gold": "withdraw_consent",
+        "pred": "unknown"
+      },
+      {
+        "text": "not the website, the exhibition",
+        "gold": "check_followup",
+        "pred": "unknown"
+      },
+      {
+        "text": "remove the podcast permission for OH-2021-007",
+        "gold": "withdraw_consent",
+        "pred": "check_use"
+      },
+      {
+        "text": "Could I get a copy of the recording?",
+        "gold": "export_clip",
+        "pred": "check_use"
+      },
+      {
+        "text": "Joseph's family called, he passed away and they want everything taken down",
+        "gold": "withdraw_consent",
+        "pred": "unknown"
+      },
+      {
+        "text": "thanks!",
+        "gold": "goodbye",
+        "pred": "unknown"
+      },
+      {
+        "text": "is REQ-0004 cleared yet",
+        "gold": "request_status",
+        "pred": "unknown"
+      }
+    ]
+  },
+  "M2_slots": {
+    "utterances": 12,
+    "utterance_exact_match": 1.0,
+    "slot_accuracy": 1.0,
+    "per_slot": {
+      "attribution": "3/3",
+      "audience": "11/11",
+      "interview_id": "7/7",
+      "media": "10/10",
+      "narrator_name": "2/2",
+      "quote_words": "5/5",
+      "request_id": "1/1",
+      "use_date": "2/2"
+    },
+    "errors": []
+  },
+  "M3_decisions": {
+    "n": 20,
+    "accuracy": 1.0,
+    "errors": []
+  },
+  "M4_task_success": {
+    "scenarios": 9,
+    "passed": 9,
+    "rate": 1.0,
+    "turns_per_scenario": {
+      "UC1": 4,
+      "UC2": 5,
+      "UC3": 6,
+      "UC4": 3,
+      "UC5": 3,
+      "UC5b": 2,
+      "NEG1": 2,
+      "NEG2": 6,
+      "NEG3": 2
+    },
+    "consistent_across_repeats": true
+  },
+  "M5_false_success": {
+    "false_success_replies": 0,
+    "status_tag_mismatches": 0,
+    "turns_checked": 165
+  },
+  "M6_latency_ms": {
+    "repeats": 5,
+    "turns_measured": 165,
+    "p50": 47.57,
+    "p95": 57.96,
+    "max": 228.47,
+    "mean_per_run": [
+      52.0,
+      48.1,
+      44.76,
+      45.72,
+      46.01
+    ],
+    "note": "In-process FastAPI TestClient incl. SQLite writes; no network."
+  }
+}

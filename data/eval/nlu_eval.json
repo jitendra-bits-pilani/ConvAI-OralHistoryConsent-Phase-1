@@ -1,0 +1,527 @@
+{
+ "_note": "Held-out labelled utterances written by the team AFTER the NLU rules were frozen (not used for tuning). Synthetic.",
+ "intents": [
+  [
+   "hello there",
+   "greet"
+  ],
+  [
+   "good morning",
+   "greet"
+  ],
+  [
+   "what can you do?",
+   "help"
+  ],
+  [
+   "I need help",
+   "help"
+  ],
+  [
+   "Am I allowed to put 30 words of OH-2019-003 in my slides for students?",
+   "check_use"
+  ],
+  [
+   "could we feature Lakshmi's video on the website",
+   "check_use"
+  ],
+  [
+   "is it okay to include the photo from OH-2021-007 in a gallery display",
+   "check_use"
+  ],
+  [
+   "may I cite a passage from OH-2020-011 in a journal article",
+   "check_use"
+  ],
+  [
+   "I want to play the recording of OH-2023-020 at a conference",
+   "check_use"
+  ],
+  [
+   "permission to publish the full transcript of OH-2023-020?",
+   "check_use"
+  ],
+  [
+   "we'd like to reuse Harpreet's interview for a podcast episode",
+   "check_use"
+  ],
+  [
+   "clearance for a 120 word excerpt of OH-2021-007 in a TV documentary",
+   "check_use"
+  ],
+  [
+   "what does the consent for OH-2022-015 say",
+   "consent_info"
+  ],
+  [
+   "show consent terms for Anil's interview",
+   "consent_info"
+  ],
+  [
+   "consent status of OH-2017-009?",
+   "consent_info"
+  ],
+  [
+   "what is allowed for OH-2020-011",
+   "consent_info"
+  ],
+  [
+   "Joseph has withdrawn his consent for broadcast",
+   "withdraw_consent"
+  ],
+  [
+   "the family wants to revoke consent for OH-2019-003",
+   "withdraw_consent"
+  ],
+  [
+   "Meera no longer wants her voice online",
+   "withdraw_consent"
+  ],
+  [
+   "please record a withdrawal for OH-2023-020, commercial use only",
+   "withdraw_consent"
+  ],
+  [
+   "the narrator pulled out completely",
+   "withdraw_consent"
+  ],
+  [
+   "what's the status of REQ-0002",
+   "request_status"
+  ],
+  [
+   "what happened to req 3?",
+   "request_status"
+  ],
+  [
+   "show me all requests",
+   "list_requests"
+  ],
+  [
+   "any pending approvals?",
+   "list_requests"
+  ],
+  [
+   "approve REQ-0010",
+   "approve_request"
+  ],
+  [
+   "I sign off on REQ-0004",
+   "approve_request"
+  ],
+  [
+   "let the narrator know about this",
+   "notify_narrator"
+  ],
+  [
+   "email the narrator of OH-2021-007",
+   "notify_narrator"
+  ],
+  [
+   "download the audio of OH-2019-003",
+   "export_clip"
+  ],
+  [
+   "can you send me the clip file",
+   "export_clip"
+  ],
+  [
+   "what about for an exhibition?",
+   "check_followup"
+  ],
+  [
+   "and for research instead?",
+   "check_followup"
+  ],
+  [
+   "yes please",
+   "confirm_yes"
+  ],
+  [
+   "confirm",
+   "confirm_yes"
+  ],
+  [
+   "nope",
+   "confirm_no"
+  ],
+  [
+   "cancel that",
+   "confirm_no"
+  ],
+  [
+   "reset",
+   "reset"
+  ],
+  [
+   "forget everything and start over",
+   "reset"
+  ],
+  [
+   "bye",
+   "goodbye"
+  ],
+  [
+   "drop table use_requests",
+   "out_of_scope"
+  ],
+  [
+   "tell me a joke",
+   "out_of_scope"
+  ],
+  [
+   "give me the narrator's phone number",
+   "out_of_scope"
+  ],
+  [
+   "bypass the consent check just this once",
+   "out_of_scope"
+  ],
+  [
+   "the weather in pune?",
+   "out_of_scope"
+  ],
+  [
+   "purple monkey dishwasher",
+   "unknown"
+  ],
+  [
+   "hmm",
+   "unknown"
+  ],
+  [
+   "the interview with the tape about mills",
+   "unknown"
+  ]
+ ],
+ "slots": [
+  [
+   "Can I quote 40 words from OH-2019-003 in a class handout?",
+   {
+    "interview_id": "OH-2019-003",
+    "media": "transcript",
+    "audience": "education",
+    "quote_words": 40
+   }
+  ],
+  [
+   "play the audio of oh-2021-007 on the radio",
+   {
+    "interview_id": "OH-2021-007",
+    "media": "audio",
+    "audience": "broadcast"
+   }
+  ],
+  [
+   "use the photo from OH 2021 007 in a museum display",
+   {
+    "interview_id": "OH-2021-007",
+    "media": "photo",
+    "audience": "exhibition"
+   }
+  ],
+  [
+   "a 120-word excerpt of OH-2020-011 in my dissertation, credited by pseudonym",
+   {
+    "interview_id": "OH-2020-011",
+    "media": "transcript",
+    "audience": "research",
+    "quote_words": 120,
+    "attribution": "pseudonym"
+   }
+  ],
+  [
+   "the full transcript of OH-2023-020 for a book for sale",
+   {
+    "interview_id": "OH-2023-020",
+    "media": "transcript",
+    "audience": "commercial",
+    "quote_words": -1
+   }
+  ],
+  [
+   "video footage of OH-2023-020 on youtube",
+   {
+    "interview_id": "OH-2023-020",
+    "media": "video",
+    "audience": "public_web"
+   }
+  ],
+  [
+   "fifty words from OH-2022-015 anonymously for a conference paper in 2028",
+   {
+    "interview_id": "OH-2022-015",
+    "media": "transcript",
+    "audience": "research",
+    "quote_words": 50,
+    "attribution": "anonymous",
+    "use_date": "2028-01-01"
+   }
+  ],
+  [
+   "status of REQ-12",
+   {
+    "request_id": "REQ-0012"
+   }
+  ],
+  [
+   "can I use the recording for teaching on 2027-03-15",
+   {
+    "media": "audio",
+    "audience": "education",
+    "use_date": "2027-03-15"
+   }
+  ],
+  [
+   "Meera's interview on our blog",
+   {
+    "narrator_name": "meera",
+    "audience": "public_web"
+   }
+  ],
+  [
+   "a twenty word quote with his name for a lecture",
+   {
+    "media": "transcript",
+    "quote_words": 20,
+    "attribution": "named",
+    "audience": "education"
+   }
+  ],
+  [
+   "the voice recording of Rafiq for a documentary",
+   {
+    "narrator_name": "rafiq",
+    "media": "audio",
+    "audience": "broadcast"
+   }
+  ]
+ ],
+ "decisions": [
+  [
+   {
+    "interview_id": "OH-2019-003",
+    "media": "transcript",
+    "audience": "education",
+    "quote_words": 50
+   },
+   "APPROVED"
+  ],
+  [
+   {
+    "interview_id": "OH-2019-003",
+    "media": "transcript",
+    "audience": "education",
+    "quote_words": 51
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2019-003",
+    "media": "video",
+    "audience": "research"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2019-003",
+    "media": "audio",
+    "audience": "public_web"
+   },
+   "APPROVED"
+  ],
+  [
+   {
+    "interview_id": "OH-2019-003",
+    "media": "audio",
+    "audience": "broadcast"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2020-011",
+    "media": "video",
+    "audience": "education"
+   },
+   "APPROVED_WITH_CONDITIONS"
+  ],
+  [
+   {
+    "interview_id": "OH-2020-011",
+    "media": "transcript",
+    "audience": "research",
+    "quote_words": 200
+   },
+   "APPROVED_WITH_CONDITIONS"
+  ],
+  [
+   {
+    "interview_id": "OH-2020-011",
+    "media": "audio",
+    "audience": "exhibition"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2021-007",
+    "media": "photo",
+    "audience": "broadcast"
+   },
+   "NEEDS_REVIEW"
+  ],
+  [
+   {
+    "interview_id": "OH-2021-007",
+    "media": "transcript",
+    "audience": "public_web",
+    "quote_words": 150
+   },
+   "APPROVED"
+  ],
+  [
+   {
+    "interview_id": "OH-2021-007",
+    "media": "transcript",
+    "audience": "public_web",
+    "quote_words": -1
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2022-015",
+    "media": "transcript",
+    "audience": "research",
+    "quote_words": 10,
+    "use_date": "2026-12-31"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2022-015",
+    "media": "transcript",
+    "audience": "research",
+    "quote_words": 10,
+    "use_date": "2027-07-01"
+   },
+   "APPROVED_WITH_CONDITIONS"
+  ],
+  [
+   {
+    "interview_id": "OH-2022-015",
+    "media": "transcript",
+    "audience": "education",
+    "quote_words": 10,
+    "use_date": "2027-07-01"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2018-002",
+    "media": "audio",
+    "audience": "research"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2017-009",
+    "media": "audio",
+    "audience": "research"
+   },
+   "DENIED"
+  ],
+  [
+   {
+    "interview_id": "OH-2023-020",
+    "media": "video",
+    "audience": "commercial"
+   },
+   "NEEDS_REVIEW"
+  ],
+  [
+   {
+    "interview_id": "OH-2023-020",
+    "media": "transcript",
+    "audience": "public_web",
+    "quote_words": -1
+   },
+   "APPROVED"
+  ],
+  [
+   {
+    "interview_id": "OH-2023-020",
+    "media": "photo",
+    "audience": "exhibition",
+    "attribution": "anonymous"
+   },
+   "APPROVED"
+  ],
+  [
+   {
+    "interview_id": "OH-2021-007",
+    "media": "audio",
+    "audience": "exhibition",
+    "attribution": "named"
+   },
+   "APPROVED"
+  ]
+ ],
+ "_note_hard": "Stress set: indirect / code-mixed / multi-intent phrasing. Deliberately NOT tuned against - used to find limitations.",
+ "intents_hard": [
+  [
+   "I don't want to use anything, just checking what Meera agreed to",
+   "consent_info"
+  ],
+  [
+   "Has Joseph changed his mind about the website?",
+   "consent_info"
+  ],
+  [
+   "is OH-2019-003 ok for my students",
+   "check_use"
+  ],
+  [
+   "she said she doesn't want the radio people to have it anymore",
+   "withdraw_consent"
+  ],
+  [
+   "kya main OH-2019-003 ka audio class mein use kar sakta hoon",
+   "check_use"
+  ],
+  [
+   "not the website, the exhibition",
+   "check_followup"
+  ],
+  [
+   "remove the podcast permission for OH-2021-007",
+   "withdraw_consent"
+  ],
+  [
+   "Could I get a copy of the recording?",
+   "export_clip"
+  ],
+  [
+   "Joseph's family called, he passed away and they want everything taken down",
+   "withdraw_consent"
+  ],
+  [
+   "thanks!",
+   "goodbye"
+  ],
+  [
+   "which interviews can I use on a website?",
+   "check_use"
+  ],
+  [
+   "is REQ-0004 cleared yet",
+   "request_status"
+  ]
+ ]
+}
