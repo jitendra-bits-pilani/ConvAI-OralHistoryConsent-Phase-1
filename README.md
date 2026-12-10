@@ -120,8 +120,6 @@ python -m pytest                                  # 71 tests (unit + scenario + 
 python scripts/run_use_cases.py                   # needs the server running; writes evidence/transcripts/
 python scripts/run_use_cases.py --inproc          # same, without a server
 python scripts/evaluate.py --repeats 5            # metrics -> evidence/metrics.json
-python scripts/make_diagrams.py                   # re-draw docs/*.png   (pip install -r requirements-docs.txt)
-python report/build_report.py                     # rebuild the PDF report
 ```
 
 To get the same request IDs as in the report, run `python scripts/reset_db.py` before starting the server and generating evidence.
@@ -134,9 +132,8 @@ To get the same request IDs as in the report, run `python scripts/reset_db.py` b
 | `evidence/screenshots/` | browser screenshots of those sessions + Swagger |
 | `evidence/pytest_output.txt`, `evidence/metrics.json` | test log and evaluation numbers |
 | `data/eval/nlu_eval.json` | labelled evaluation set (normal + stress) |
-| `docs/` | diagrams |
-| `report/` | report PDF, proposal PDF (for faculty approval) + build scripts |
-| `docs/PROJECT_PROPOSAL.md` | title, users, problem, 5 use cases, architecture, Phase II plan |
+| `docs/` | architecture, component, pipeline and data-model diagrams (`fig1`–`fig4`) |
+| `report/` | technical report PDF (`Group_40_A1_PhaseI_Report.pdf`) |
 
 ## 7. Limitations (Phase I)
 
