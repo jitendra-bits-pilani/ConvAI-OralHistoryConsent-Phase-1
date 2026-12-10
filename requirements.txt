@@ -1,0 +1,8 @@
+# runtime
+fastapi==0.165.2
+uvicorn==0.52.1
+pydantic==2.13.4
+# tests + evidence scripts
+pytest==9.2.0
+httpx==0.28.1
+requests==2.32.5

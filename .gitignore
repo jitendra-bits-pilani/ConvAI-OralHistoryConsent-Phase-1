@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/*.db
+data/*.db-journal
+.venv/
+venv/
+*.log
+
+# not part of the project: personal contact details + course handout
+Student-group-details.txt
+AIMLCZG521_CRB_Assignment_1_Phase_I.docx.pdf
+report/_img/
