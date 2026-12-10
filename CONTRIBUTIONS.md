@@ -2,16 +2,16 @@
 
 Coordinator: **Jitendra Rajput**
 
-> Timestamps below are the PLANNED ones - correct them after recording.
+> Video timestamps are taken from the Microsoft Stream recording (see STREAM_LINK.txt).
 > Fill the *Video timestamp* column after recording, and the *Commit IDs* column from `git log`.
 > Each member should commit their own files from their own GitHub account so the history matches this table.
 
 | Member | Registration No. | Technical contribution | Owned files / functions | Video timestamp | Demonstrated component | Repository evidence |
 |--------|------------------|------------------------|-------------------------|-----------------|------------------------|---------------------|
-| Jitendra Rajput | 2025AA05145 | FastAPI layer, dialogue manager (state, slot filling, clarification, confirmation, response generation), config, web UI, scenario + API tests | `src/oralbot/main.py` (`create_app`, `/chat`, `/sessions`), `src/oralbot/dialogue.py` (`DialogueManager.handle`, `_route`, `_resolve_interview`, `_continue_task`, `_do_*`), `src/oralbot/config.py`, `static/index.html`, `scripts/chat_cli.py`, `tests/test_dialogue_scenarios.py`, `tests/test_api.py` |00, 00 | Server startup, UC1 + UC2 live, multi-turn context | `290ad36`, `eb1249f`, `e501efb`, `047ad08`, `4646fe6` |
-| Ghanshyam Desai | 2025AA05217 | NLU: preprocessing, weighted intent classifier, slot extraction, ambiguity flags, eval set | `src/oralbot/nlu.py` (`preprocess`, `classify_intent`, `extract_slots`, `parse`), `tests/test_nlu.py`, `data/eval/nlu_eval.json`, `scripts/evaluate.py` (M1/M2) | 00 | NLU unit tests + evaluate.py intent/slot metrics, stress-set errors | `a70dd0b`, `f4a2abf` |
-| Navin Kumar | 2025AA05872 | Consent rule engine: media/audience/quote/embargo/attribution/withdrawal checks, explanation of reasons, re-validation after consent change | `src/oralbot/consent_rules.py` (`evaluate_use_request`, `find_requests_broken_by`, `_when_was_removed`), `tests/test_consent_rules.py`, decision set in `nlu_eval.json` (M3) |00 | UC3 + UC4 (withdrawal, embargo) and rule tests | `c69ce07` |
-| Sravani Saluru | 2025AB05184 | SQLite schema, versioned consent storage, seed data, tool layer with status semantics (EXECUTED/SIMULATED/FAILED/PENDING_APPROVAL), transactions + audit, evidence script | `src/oralbot/db.py`, `src/oralbot/seed_data.py`, `src/oralbot/tools.py` (`check_and_record_use`, `record_withdrawal`, `approve_pending_request`, `notify_narrator`, `export_media_clip`), `tests/test_tools.py`, `scripts/run_use_cases.py`, `scripts/reset_db.py` | 10:15–13:30 | UC5 approval flow, NEG2 tool failure, DB-failure rollback test | `aa82fea`, `64126f7` |
+| Jitendra Rajput | 2025AA05145 | FastAPI layer, dialogue manager (state, slot filling, clarification, confirmation, response generation), config, web UI, scenario + API tests | `src/oralbot/main.py` (`create_app`, `/chat`, `/sessions`), `src/oralbot/dialogue.py` (`DialogueManager.handle`, `_route`, `_resolve_interview`, `_continue_task`, `_do_*`), `src/oralbot/config.py`, `static/index.html`, `scripts/chat_cli.py`, `tests/test_dialogue_scenarios.py`, `tests/test_api.py` | 00:00–04:05, 17:46–24:01 | Intro, architecture, app startup; live demo of UC1–UC4 in the web UI (teacher, curator, archivist, researcher); test/evaluation summary; commit history; limitations | `290ad36`, `eb1249f`, `e501efb`, `047ad08`, `4646fe6`, `434d0ff`, `066dec9` |
+| Ghanshyam Desai | 2025AA05217 | NLU: preprocessing, weighted intent classifier, slot extraction, ambiguity flags, eval set | `src/oralbot/nlu.py` (`preprocess`, `classify_intent`, `extract_slots`, `parse`), `tests/test_nlu.py`, `data/eval/nlu_eval.json`, `scripts/evaluate.py` (M1/M2) | 04:05–09:21 | nlu.py walkthrough (intents, slots, ambiguity), test_nlu.py run, evaluate.py metrics | `a70dd0b`, `f4a2abf` |
+| Navin Kumar | 2025AA05872 | Consent rule engine: media/audience/quote/embargo/attribution/withdrawal checks, explanation of reasons, re-validation after consent change | `src/oralbot/consent_rules.py` (`evaluate_use_request`, `find_requests_broken_by`, `_when_was_removed`), `tests/test_consent_rules.py`, decision set in `nlu_eval.json` (M3) | 09:21–14:22 | consent_rules.py walkthrough (checks in order, withdrawal history), test_consent_rules.py, docs/ diagrams | `c69ce07` |
+| Sravani Saluru | 2025AB05184 | SQLite schema, versioned consent storage, seed data, tool layer with status semantics (EXECUTED/SIMULATED/FAILED/PENDING_APPROVAL), transactions + audit, evidence script | `src/oralbot/db.py`, `src/oralbot/seed_data.py`, `src/oralbot/tools.py` (`check_and_record_use`, `record_withdrawal`, `approve_pending_request`, `notify_narrator`, `export_media_clip`), `tests/test_tools.py`, `scripts/run_use_cases.py`, `scripts/reset_db.py` | 14:22–17:46 | db.py schema + versioned consent, tools.py status tags, transaction + DB-failure rollback test | `aa82fea`, `64126f7` |
 
 ## Challenge and resolution per member
 
@@ -44,7 +44,7 @@ AI assistance is disclosed (README §9 / report §12), and every member can expl
 
 | Member | Registration No. | Owned source files / tasks | Commit IDs / evidence | Signature / date |
 |--------|------------------|----------------------------|-----------------------|------------------|
-| 1 Jitendra Rajput | 2025AA05145 | main.py, dialogue.py, config.py, UI, scenario/API tests | `290ad36`, `eb1249f`, `e501efb`, `047ad08`, `4646fe6` | |
+| 1 Jitendra Rajput | 2025AA05145 | main.py, dialogue.py, config.py, UI, scenario/API tests | `290ad36`, `eb1249f`, `e501efb`, `047ad08`, `4646fe6`, `434d0ff`, `066dec9` | |
 | 2 Ghanshyam Desai | 2025AA05217 | nlu.py, test_nlu.py, eval set | `a70dd0b`, `f4a2abf` | |
 | 3 Navin Kumar | 2025AA05872 | consent_rules.py, test_consent_rules.py | `c69ce07` | |
 | 4 Sravani Saluru | 2025AB05184 | db.py, seed_data.py, tools.py, test_tools.py | `aa82fea`, `64126f7` | |
