@@ -1,0 +1,65 @@
+[
+  {
+    "id": "UC1",
+    "title": "Quotation clearance within / over the word limit",
+    "session_id": "UC1-verify",
+    "turns": 4,
+    "result": "PASS"
+  },
+  {
+    "id": "UC2",
+    "title": "Ambiguous narrator reference and ambiguous media",
+    "session_id": "UC2-verify",
+    "turns": 5,
+    "result": "PASS"
+  },
+  {
+    "id": "UC3",
+    "title": "Consent withdrawal and respecting it in later requests",
+    "session_id": "UC3-verify",
+    "turns": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "UC4",
+    "title": "Embargo, vague quote length and anonymity",
+    "session_id": "UC4-verify",
+    "turns": 3,
+    "result": "PASS"
+  },
+  {
+    "id": "UC5",
+    "title": "Broadcast use needs archivist approval",
+    "session_id": "UC5-verify",
+    "turns": 3,
+    "result": "PASS"
+  },
+  {
+    "id": "UC5b",
+    "title": "Archivist signs off the pending request",
+    "session_id": "UC5b-verify",
+    "turns": 2,
+    "result": "PASS"
+  },
+  {
+    "id": "NEG1",
+    "title": "Invalid interview ID then recovery",
+    "session_id": "NEG1-verify",
+    "turns": 2,
+    "result": "PASS"
+  },
+  {
+    "id": "NEG2",
+    "title": "Unavailable tool, simulated tool, out-of-scope and empty input",
+    "session_id": "NEG2-verify",
+    "turns": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "NEG3",
+    "title": "Withdrawn and missing consent",
+    "session_id": "NEG3-verify",
+    "turns": 2,
+    "result": "PASS"
+  }
+]
