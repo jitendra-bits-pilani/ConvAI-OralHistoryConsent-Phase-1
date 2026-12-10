@@ -1,5 +1,5 @@
 Microsoft Stream recording (Group 40, Assignment 1 Phase I):
-<PASTE STREAM LINK HERE - check that faculty can open it before submitting>
+https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/2025aa05145_wilp_bits-pilani_ac_in/IQBKHDl4MHKeT5FfQeQfcFoYAd6SLYAdw6UlW1lDKAB-5Vk?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view
 
 GitHub repository:
 https://github.com/jitendra-bits-pilani/ConvAI-OralHistoryConsent-Phase-1   (branch: main, tag: assignment-1)
