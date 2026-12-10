@@ -1,0 +1,5 @@
+Microsoft Stream recording (Group 40, Assignment 1 Phase I):
+<PASTE STREAM LINK HERE - check that faculty can open it before submitting>
+
+GitHub repository:
+https://github.com/jitendra-bits-pilani/ConvAI-OralHistoryConsent-Phase-1   (branch: main, tag: assignment-1)
