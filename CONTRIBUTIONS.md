@@ -1,0 +1,50 @@
+# Individual contribution matrix – Group 40
+
+Coordinator: **Jitendra Rajput**
+
+> Timestamps below are the PLANNED ones - correct them after recording.
+> Fill the *Video timestamp* column after recording, and the *Commit IDs* column from `git log`.
+> Each member should commit their own files from their own GitHub account so the history matches this table.
+
+| Member | Registration No. | Technical contribution | Owned files / functions | Video timestamp | Demonstrated component | Repository evidence |
+|--------|------------------|------------------------|-------------------------|-----------------|------------------------|---------------------|
+| Jitendra Rajput | 2025AA05145 | FastAPI layer, dialogue manager (state, slot filling, clarification, confirmation, response generation), config, web UI, scenario + API tests | `src/oralbot/main.py` (`create_app`, `/chat`, `/sessions`), `src/oralbot/dialogue.py` (`DialogueManager.handle`, `_route`, `_resolve_interview`, `_continue_task`, `_do_*`), `src/oralbot/config.py`, `static/index.html`, `scripts/chat_cli.py`, `tests/test_dialogue_scenarios.py`, `tests/test_api.py` |00, 00 | Server startup, UC1 + UC2 live, multi-turn context | `290ad36`, `eb1249f`, `e501efb`, `047ad08`, `4646fe6` |
+| Ghanshyam Desai | 2025AA05217 | NLU: preprocessing, weighted intent classifier, slot extraction, ambiguity flags, eval set | `src/oralbot/nlu.py` (`preprocess`, `classify_intent`, `extract_slots`, `parse`), `tests/test_nlu.py`, `data/eval/nlu_eval.json`, `scripts/evaluate.py` (M1/M2) | 00 | NLU unit tests + evaluate.py intent/slot metrics, stress-set errors | `a70dd0b`, `f4a2abf` |
+| Navin Kumar | 2025AA05872 | Consent rule engine: media/audience/quote/embargo/attribution/withdrawal checks, explanation of reasons, re-validation after consent change | `src/oralbot/consent_rules.py` (`evaluate_use_request`, `find_requests_broken_by`, `_when_was_removed`), `tests/test_consent_rules.py`, decision set in `nlu_eval.json` (M3) |00 | UC3 + UC4 (withdrawal, embargo) and rule tests | `c69ce07` |
+| Sravani Saluru | 2025AB05184 | SQLite schema, versioned consent storage, seed data, tool layer with status semantics (EXECUTED/SIMULATED/FAILED/PENDING_APPROVAL), transactions + audit, evidence script | `src/oralbot/db.py`, `src/oralbot/seed_data.py`, `src/oralbot/tools.py` (`check_and_record_use`, `record_withdrawal`, `approve_pending_request`, `notify_narrator`, `export_media_clip`), `tests/test_tools.py`, `scripts/run_use_cases.py`, `scripts/reset_db.py` | 10:15–13:30 | UC5 approval flow, NEG2 tool failure, DB-failure rollback test | `aa82fea`, `64126f7` |
+
+## Challenge and resolution per member
+
+**Jitendra – dialogue manager.** Short answers to a clarification question were classified as new intents.
+For example, "ok and 50 words with her name?" starts with "ok", so it was treated as a *yes* to nothing.
+We added the `_looks_like_answer` check: if we are waiting for a slot and the message contains that slot,
+the message is an answer and gets merged. Yes/no is now only accepted for short replies. A follow-up like
+"what about for a class?" copies the slots of the last check (`last_check`), so the user never repeats the interview ID.
+
+**Ghanshyam – NLU.** Some words point to more than one media type. "Clip" can be audio or video, and
+"a quote from the audio recording" mentions both transcript and audio. "Clip" alone now sets a
+`media_ambiguous` flag and the bot asks. A word count in the message means the user wants a transcript quote.
+Number words ("forty words") and loose IDs ("oh 2021 007") are normalised. The stress set showed the limits
+of rules (25%), which is the main motivation for the Phase II embedding fallback.
+
+**Navin – rule engine.** At first a denial only said "audience not allowed". That is wrong when the narrator
+*withdrew* that permission, because the archive needs to know it was withdrawn and when. `_when_was_removed`
+walks the consent version history and reports the version and date of removal. Attribution was made a
+*condition* (use a pseudonym) instead of a denial, because the use is still allowed with the right credit line.
+
+**Sravani – data + tools.** A withdrawal touches three things: it supersedes the old version, inserts the new
+version, and revokes earlier clearances. A crash in the middle could leave a half-withdrawn consent while the bot
+said "done". Everything now runs in one transaction with rollback, and the tool returns `FAILED` with "nothing
+changed". `test_withdrawal_db_failure_is_reported_and_rolled_back` forces a DB error to prove this.
+
+## Declaration
+
+We declare that the identified contributions are accurate, code and evaluation evidence are authentic,
+AI assistance is disclosed (README §9 / report §12), and every member can explain and reproduce their own work.
+
+| Member | Registration No. | Owned source files / tasks | Commit IDs / evidence | Signature / date |
+|--------|------------------|----------------------------|-----------------------|------------------|
+| 1 Jitendra Rajput | 2025AA05145 | main.py, dialogue.py, config.py, UI, scenario/API tests | `290ad36`, `eb1249f`, `e501efb`, `047ad08`, `4646fe6` | |
+| 2 Ghanshyam Desai | 2025AA05217 | nlu.py, test_nlu.py, eval set | `a70dd0b`, `f4a2abf` | |
+| 3 Navin Kumar | 2025AA05872 | consent_rules.py, test_consent_rules.py | `c69ce07` | |
+| 4 Sravani Saluru | 2025AB05184 | db.py, seed_data.py, tools.py, test_tools.py | `aa82fea`, `64126f7` | |
