@@ -1,0 +1,118 @@
+INFO:     Started server process [16312]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49988 - "GET /health HTTP/1.1" 200 OK
+2026-12-05 21:42:42,605 INFO oralbot.api: session=UC1-demo intent=greet action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,650 INFO oralbot.api: session=UC1-demo intent=check_use action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,694 INFO oralbot.api: session=UC1-demo intent=check_followup action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,734 INFO oralbot.api: session=UC1-demo intent=unknown action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,778 INFO oralbot.api: session=UC2-demo intent=check_use action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,810 INFO oralbot.api: session=UC2-demo intent=unknown action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,850 INFO oralbot.api: session=UC2-demo intent=unknown action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,878 INFO oralbot.api: session=UC2-demo intent=check_use action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,915 INFO oralbot.api: session=UC2-demo intent=unknown action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,947 INFO oralbot.api: session=UC3-demo intent=consent_info action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:42,981 INFO oralbot.api: session=UC3-demo intent=withdraw_consent action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,022 INFO oralbot.api: session=UC3-demo intent=confirm_yes action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,061 INFO oralbot.api: session=UC3-demo intent=check_use action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,100 INFO oralbot.api: session=UC3-demo intent=check_followup action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,130 INFO oralbot.api: session=UC3-demo intent=request_status action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,164 INFO oralbot.api: session=UC4-demo intent=check_use action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,207 INFO oralbot.api: session=UC4-demo intent=unknown action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,251 INFO oralbot.api: session=UC4-demo intent=check_followup action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,296 INFO oralbot.api: session=UC5-demo intent=check_use action=PENDING_APPROVAL
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,332 INFO oralbot.api: session=UC5-demo intent=approve_request action=FAILED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,364 INFO oralbot.api: session=UC5-demo intent=list_requests action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,417 INFO oralbot.api: session=UC5b-demo intent=approve_request action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,456 INFO oralbot.api: session=UC5b-demo intent=request_status action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,496 INFO oralbot.api: session=NEG1-demo intent=check_use action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,548 INFO oralbot.api: session=NEG1-demo intent=unknown action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,599 INFO oralbot.api: session=NEG2-demo intent=export_clip action=FAILED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,639 INFO oralbot.api: session=NEG2-demo intent=notify_narrator action=SIMULATED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,667 INFO oralbot.api: session=NEG2-demo intent=out_of_scope action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,698 INFO oralbot.api: session=NEG2-demo intent=out_of_scope action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,727 INFO oralbot.api: session=NEG2-demo intent=empty_input action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,757 INFO oralbot.api: session=NEG2-demo intent=unknown action=None
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,802 INFO oralbot.api: session=NEG3-demo intent=check_use action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+2026-12-05 21:42:43,845 INFO oralbot.api: session=NEG3-demo intent=check_use action=EXECUTED
+INFO:     127.0.0.1:49992 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58587 - "GET /?session=UC1-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58587 - "GET /sessions/UC1-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58587 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62041 - "GET /?session=UC2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62041 - "GET /sessions/UC2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62041 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53711 - "GET /?session=UC3-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53711 - "GET /sessions/UC3-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53711 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49727 - "GET /?session=UC4-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49727 - "GET /sessions/UC4-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54896 - "GET /?session=UC5-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "GET /sessions/UC5-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50781 - "GET /?session=NEG2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50781 - "GET /sessions/NEG2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50781 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63714 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63714 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59607 - "GET /?session=UC1-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59607 - "GET /sessions/UC1-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59607 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52207 - "GET /?session=UC2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52207 - "GET /sessions/UC2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52207 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65294 - "GET /?session=UC3-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65294 - "GET /sessions/UC3-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53912 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53880 - "GET /?session=UC4-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53880 - "GET /sessions/UC4-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53880 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51301 - "GET /?session=UC5-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51301 - "GET /sessions/UC5-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51301 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55780 - "GET /?session=UC5b-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "GET /sessions/UC5b-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58274 - "GET /?session=NEG1-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58274 - "GET /sessions/NEG1-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58274 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55434 - "GET /?session=NEG2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55434 - "GET /sessions/NEG2-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55434 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50775 - "GET /?session=NEG3-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50775 - "GET /sessions/NEG3-demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50775 - "GET /favicon.ico HTTP/1.1" 404 Not Found
